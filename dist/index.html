@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELORA — Modern Essentials</title>
+<meta name="description" content="Discover Velora's considered essentials: contemporary clothing, thoughtful silhouettes and a curated collection.">
+<meta name="theme-color" content="#232822">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/sans.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css"><script defer src="app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="announcement">Complimentary delivery on orders over €100</div>
+<header class="header">
+<div class="header-inner">
+<button id="mobile-nav" class="icon-btn mobile-only" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation"><span class="hamburger"></span></button>
+<a class="wordmark" href="#home" aria-label="Velora home">VELORA<span>.</span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#collection" data-nav="All">Shop all</a><a href="#collection" data-nav="Women">Women</a><a href="#collection" data-nav="Men">Men</a><a href="#collection" data-nav="Accessories">Accessories</a></nav>
+<div class="header-actions">
+<button id="search-toggle" class="icon-btn" aria-label="Search collection"><span class="icon" data-icon="search"></span></button>
+<button id="favorites-toggle" class="icon-btn" aria-label="View favourites"><span class="icon" data-icon="heart"></span><span class="counter" id="favorites-count" hidden>0</span></button>
+<button id="bag-toggle" class="icon-btn bag-toggle" aria-label="Open shopping bag, 0 items"><span class="icon" data-icon="bag"></span><span class="bag-label">Bag</span><span class="bag-count" id="bag-count">0</span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero" id="home">
+<div class="hero-copy"><p class="eyebrow">THE EVERYDAY COLLECTION</p><h1>Wear what<br>feels like<br><em>you.</em></h1><p>Quiet confidence. Considered silhouettes. A wardrobe that moves with you, season after season.</p><a class="button button-light" href="#collection" data-nav="All">Explore the collection</a></div>
+<div class="hero-media"><img src="assets/hero.webp" alt="Two models wearing understated contemporary tailoring outdoors beside a modern stone building" fetchpriority="high"><span class="hero-note">Designed for the everyday.</span></div>
+</section>
+<section class="collection" id="collection">
+<div class="collection-heading"><div><p class="eyebrow">THE EDIT</p><h2>Considered essentials.</h2></div><p>Pieces to reach for again and again. Defined by clean lines, effortless layers and enduring colour.</p></div>
+<div class="catalog-nav">
+<div id="categories" class="categories" aria-label="Shop categories"><button type="button" class="selected" data-category="All" aria-pressed="true">All pieces</button><button type="button" data-category="Women" aria-pressed="false">Women</button><button type="button" data-category="Men" aria-pressed="false">Men</button><button type="button" data-category="Accessories" aria-pressed="false">Accessories</button></div>
+<div class="catalog-actions"><button class="filter-toggle" id="filter-toggle" aria-expanded="true" aria-controls="filters"><span class="icon" data-icon="filter"></span> Filters</button><label class="sort-label"><span>Sort by</span><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name A–Z</option></select></label></div>
+</div>
+<div class="catalog-layout" id="catalog-layout">
+<aside class="filters" id="filters" aria-label="Collection filters">
+<div class="filter-header"><h3>Filter by</h3><button class="text-btn" id="reset-filters">Reset</button></div>
+<label class="search-input"><span class="icon" data-icon="search"></span><input id="search-input" type="search" placeholder="Search pieces" aria-label="Search pieces"></label>
+<fieldset><legend>Size</legend><div class="size-filters" id="size-filters"><button type="button" data-size="XS" aria-pressed="false">XS</button><button type="button" data-size="S" aria-pressed="false">S</button><button type="button" data-size="M" aria-pressed="false">M</button><button type="button" data-size="L" aria-pressed="false">L</button><button type="button" data-size="XL" aria-pressed="false">XL</button><button type="button" data-size="One size" aria-pressed="false">One size</button></div></fieldset>
+<fieldset><legend>Price</legend><div class="price-range"><span>Up to</span><output id="price-output" for="price">€180</output></div><input id="price" type="range" min="30" max="180" step="5" value="180" aria-label="Maximum price"><div class="range-ends"><span>€30</span><span>€180</span></div></fieldset>
+<label class="favorites-filter"><input type="checkbox" id="favorites-only"> Show favourites only</label>
+</aside>
+<div class="catalog-main"><div class="results-bar"><span id="results-count" role="status">8 pieces</span><button class="text-btn" id="clear-search" hidden>Clear search</button></div><div class="products" id="products"></div><div class="empty" id="empty" hidden><span class="icon" data-icon="search"></span><h3>No matching pieces.</h3><p>Try a different search or clear your filters.</p><button class="button" id="empty-reset">View all pieces</button></div></div>
+</div>
+</section>
+<section class="brand-section"><div><p class="eyebrow">THE VELORA APPROACH</p><h2>Less, but better.</h2></div><div><p>We believe your favourite pieces should be the ones you wear most. Our collection brings together easy proportions, thoughtful details and versatile colours.</p><a href="#collection" class="underlink" data-nav="All">Find your everyday favourites</a></div></section>
+<div class="service-bar"><div><span class="icon" data-icon="truck"></span><strong>Thoughtful delivery</strong><span>Complimentary over €100</span></div><div><span class="icon" data-icon="return"></span><strong>Easy returns</strong><span>14-day return window</span></div><div><span class="icon" data-icon="heart"></span><strong>Made for repeat wear</strong><span>Timeless, versatile essentials</span></div></div>
+</main>
+<footer><div><a class="wordmark" href="#home">VELORA<span>.</span></a><p>Modern essentials for everyday life.</p></div><nav aria-label="Footer navigation"><a href="#collection" data-nav="Women">Women</a><a href="#collection" data-nav="Men">Men</a><a href="#collection" data-nav="Accessories">Accessories</a></nav><p class="demo-note">Website example. Checkout is a demonstration; no payments or real orders are processed.</p></footer>
+<dialog id="product-dialog" class="product-dialog" aria-labelledby="product-name">
+<div class="dialog-layout"><button class="icon-btn close-btn" type="button" data-close="product-dialog" aria-label="Close product details"><span class="icon" data-icon="close"></span></button><div class="detail-media"><img id="detail-image" alt=""></div><div class="detail-body"><p id="detail-category" class="eyebrow"></p><h2 id="product-name"></h2><p id="detail-price" class="detail-price"></p><p id="detail-description" class="detail-description"></p><p class="color-label">Colour: <strong id="detail-color"></strong></p><span id="detail-swatch" class="color-swatch" aria-hidden="true"></span><form id="product-form"><fieldset><legend>Select size <span id="size-required">(required)</span></legend><div id="detail-sizes" class="detail-sizes"></div></fieldset><div class="detail-actions"><button id="add-to-bag" class="button" type="submit">Add to bag</button><button class="square-button" id="detail-favorite" type="button" aria-label="Save to favourites" aria-pressed="false"><span class="icon" data-icon="heart"></span></button></div><p class="inline-error" id="size-error" aria-live="polite"></p></form><details><summary>Product details & care</summary><p id="detail-care"></p></details></div></div>
+</dialog>
+<dialog id="bag-dialog" class="bag-dialog" aria-labelledby="bag-title">
+<div class="bag-shell"><header class="bag-header"><h2 id="bag-title">Your bag <span id="bag-title-count">(0)</span></h2><button class="icon-btn" type="button" data-close="bag-dialog" aria-label="Close bag"><span class="icon" data-icon="close"></span></button></header><div id="bag-content"></div></div>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body></html>
